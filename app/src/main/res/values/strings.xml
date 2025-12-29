@@ -1,0 +1,46 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">位置共享</string>
+    
+    <!-- Main Activity -->
+    <string name="create_room">创建房间</string>
+    <string name="join_room">加入房间</string>
+    <string name="my_rooms">我的房间</string>
+    <string name="no_rooms">暂无房间\n点击上方按钮创建或加入房间</string>
+    
+    <!-- Room Activity -->
+    <string name="location_sharing">位置共享</string>
+    <string name="location_list">位置列表</string>
+    <string name="room_info">房间信息</string>
+    <string name="leave_room">离开房间</string>
+    <string name="member_count">成员数: %d</string>
+    
+    <!-- Dialogs -->
+    <string name="create_room_title">创建房间</string>
+    <string name="join_room_title">加入房间</string>
+    <string name="room_name_hint">房间名称</string>
+    <string name="room_id_hint">房间ID</string>
+    <string name="create">创建</string>
+    <string name="join">加入</string>
+    <string name="cancel">取消</string>
+    <string name="ok">确定</string>
+    
+    <!-- Messages -->
+    <string name="room_created">房间创建成功</string>
+    <string name="room_joined">成功加入房间</string>
+    <string name="room_left">已离开房间</string>
+    <string name="location_sharing_started">开始共享位置</string>
+    <string name="location_sharing_stopped">停止共享位置</string>
+    <string name="permission_required">需要位置权限才能使用位置共享功能</string>
+    <string name="notification_permission_required">需要通知权限以保持位置共享服务运行</string>
+    
+    <!-- Service -->
+    <string name="notification_title">位置共享中</string>
+    <string name="notification_content">正在房间中共享您的位置</string>
+    
+    <!-- AMap -->
+    <!-- 注意：这里不要提交真实 Key 到公开仓库；本地调试请替换成你在高德开放平台创建应用后得到的 Key -->
+    <string name="amap_api_key">c811b970bddeb4f59a9471574fce8292</string>
+    <string name="amap_key_error">高德地图API Key配置错误，请检查</string>
+    <string name="location_error">定位失败，请检查网络和GPS设置</string>
+</resources>

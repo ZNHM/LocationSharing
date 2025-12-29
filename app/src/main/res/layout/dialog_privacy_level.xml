@@ -1,0 +1,123 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout 
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:orientation="vertical"
+    android:padding="16dp">
+
+    <!-- 标题 -->
+    <TextView
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="选择隐私保护级别"
+        android:textSize="20sp"
+        android:textStyle="bold"
+        android:textColor="?android:attr/textColorPrimary"
+        android:paddingBottom="8dp" />
+
+    <!-- 说明 -->
+    <TextView
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="差分隐私通过添加数学噪声保护你的精确位置，级别越高隐私保护越强"
+        android:textSize="14sp"
+        android:textColor="?android:attr/textColorSecondary"
+        android:paddingBottom="16dp" />
+
+    <!-- 隐私级别选项 -->
+    <RadioGroup
+        android:id="@+id/radio_group_privacy_level"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content">
+
+        <!-- 精确位置 -->
+        <RadioButton
+            android:id="@+id/radio_precise"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="精确位置"
+            android:padding="12dp" />
+        
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="显示精确位置（±10米），适合朋友间精确定位"
+            android:textSize="12sp"
+            android:textColor="?android:attr/textColorTertiary"
+            android:paddingStart="40dp"
+            android:paddingEnd="16dp"
+            android:paddingBottom="8dp" />
+
+        <!-- 平衡模式 -->
+        <RadioButton
+            android:id="@+id/radio_balanced"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="平衡模式（推荐）"
+            android:padding="12dp"
+            android:checked="true" />
+        
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="添加适度噪声（±50米），平衡精度与隐私"
+            android:textSize="12sp"
+            android:textColor="?android:attr/textColorTertiary"
+            android:paddingStart="40dp"
+            android:paddingEnd="16dp"
+            android:paddingBottom="8dp" />
+
+        <!-- 高隐私 -->
+        <RadioButton
+            android:id="@+id/radio_private"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="高隐私"
+            android:padding="12dp" />
+        
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="添加强噪声（±200米），提供高隐私保护"
+            android:textSize="12sp"
+            android:textColor="?android:attr/textColorTertiary"
+            android:paddingStart="40dp"
+            android:paddingEnd="16dp"
+            android:paddingBottom="8dp" />
+
+        <!-- 极致隐私 -->
+        <RadioButton
+            android:id="@+id/radio_maximum"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="极致隐私"
+            android:padding="12dp" />
+        
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="添加极强噪声（±500米），最大程度保护隐私"
+            android:textSize="12sp"
+            android:textColor="?android:attr/textColorTertiary"
+            android:paddingStart="40dp"
+            android:paddingEnd="16dp" />
+    </RadioGroup>
+
+    <!-- 提示信息 -->
+    <com.google.android.material.card.MaterialCardView
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="16dp"
+        android:backgroundTint="#FFF3E0">
+        
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="💡 提示：差分隐私会在加密前添加数学噪声，即使房间成员也无法获知你的精确位置"
+            android:textSize="12sp"
+            android:textColor="?android:attr/textColorSecondary"
+            android:padding="12dp" />
+    </com.google.android.material.card.MaterialCardView>
+</LinearLayout>
+
